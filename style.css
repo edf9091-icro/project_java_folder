@@ -11,7 +11,7 @@ body{
 }
 
 header{
-    position:fixed;
+    position:relative;
     top:0;
     width:100%;
     background:#0f172a;
@@ -19,10 +19,12 @@ header{
     z-index:100;
 }
 
+
 nav{
-    display:flex;
-    justify-content:space-between;
+    flex-direction:column;
     align-items:center;
+    gap:20px;
+    padding:20px;
 }
 
 .logo{
@@ -32,10 +34,11 @@ nav{
 }
 
 nav ul{
-    display:flex;
-    list-style:none;
-    gap:30px;
-}
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+   }
 
 nav a{
     color:white;
@@ -62,16 +65,36 @@ nav a:hover{
     width:70%;
 }
 
+.hero{
+
+    min-height:auto;
+
+    padding:60px 8%;
+
+    text-align:center;
+
+}
+
 .hero h1{
-    font-size:70px;
-    margin-bottom:20px;
+
+    font-size:46px;
+
 }
 
 .hero h3{
-    font-size:24px;
-    line-height:40px;
-    margin-bottom:40px;
-    font-weight:400;
+
+    font-size:18px;
+
+    line-height:30px;
+
+}
+
+.botao{
+
+    display:inline-block;
+
+    margin-top:20px;
+
 }
 
 .botao{
@@ -404,4 +427,47 @@ nav a:hover{
 .curiosidade p{
     color:#555;
     line-height:28px;
+}
+
+.card,
+.evento,
+.estrutura-card,
+.app-card,
+.curiosidade,
+.box{
+
+    width:100%;
+
+    padding:25px;
+
+    box-sizing:border-box;
+
+}
+
+.sobre h2,
+.historia h2,
+.estrutura h2,
+.aplicacoes h2,
+.vantagens h2,
+.curiosidades h2{
+
+    font-size:30px;
+
+}
+
+.descricao,
+.historia-intro,
+.estrutura-descricao,
+.aplicacoes-descricao{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.fluxo{
+
+    display:flex;
+
 }
