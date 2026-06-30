@@ -1,0 +1,407 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#0f172a;
+    padding:20px 80px;
+    z-index:100;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#ff9800;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff9800;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#007396,#0f172a);
+    color:white;
+}
+
+.hero-text{
+    width:70%;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero h3{
+    font-size:24px;
+    line-height:40px;
+    margin-bottom:40px;
+    font-weight:400;
+}
+
+.botao{
+    display:inline-block;
+    padding:18px 40px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:20px;
+    transition:0.4s;
+}
+
+.botao:hover{
+    background:white;
+    color:#007396;
+}
+.sobre{
+    padding:120px 10%;
+    background:white;
+    text-align:center;
+}
+
+.sobre h2{
+    font-size:42px;
+    color:#007396;
+    margin-bottom:30px;
+}
+
+.descricao{
+    max-width:900px;
+    margin:0 auto 60px;
+    font-size:20px;
+    line-height:35px;
+    color:#555;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#007396;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.card p{
+    color:#555;
+    line-height:28px;
+}
+
+.historia{
+    padding:120px 10%;
+    background:#eef6fa;
+    text-align:center;
+}
+
+.historia h2{
+    font-size:42px;
+    color:#007396;
+    margin-bottom:25px;
+}
+
+.historia-intro{
+    max-width:850px;
+    margin:0 auto 70px;
+    color:#555;
+    line-height:32px;
+    font-size:20px;
+}
+
+.timeline{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.evento{
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.35s;
+    border-top:6px solid #007396;
+}
+
+.evento:hover{
+    transform:translateY(-10px);
+}
+
+.evento span{
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    padding:8px 18px;
+    border-radius:20px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.evento h3{
+    color:#007396;
+    margin-bottom:18px;
+}
+
+.evento p{
+    line-height:28px;
+    color:#555;
+}
+
+.estrutura{
+    padding:90px 8%;
+    background:white;
+    text-align:center;
+}
+
+.estrutura h2{
+    font-size:36px;
+    color:#007396;
+    margin-bottom:25px;
+}
+
+.estrutura-descricao{
+    max-width:800px;
+    margin:0 auto 50px;
+    color:#555;
+    font-size:18px;
+    line-height:32px;
+}
+
+.estrutura-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-bottom:60px;
+}
+
+.estrutura-card{
+    background:#f8f8f8;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.estrutura-card:hover{
+    transform:translateY(-8px);
+}
+
+.estrutura-card h3{
+    color:#007396;
+    margin-bottom:18px;
+    font-size:24px;
+}
+
+.estrutura-card p{
+    color:#555;
+    line-height:28px;
+}
+
+.fluxo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.bloco{
+    background:#007396;
+    color:white;
+    padding:15px 22px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.seta{
+    font-size:28px;
+    color:#ff9800;
+}
+
+.aplicacoes{
+    padding:90px 8%;
+    background:#eef6fa;
+    text-align:center;
+}
+
+.aplicacoes h2{
+    font-size:36px;
+    color:#007396;
+    margin-bottom:25px;
+}
+
+.aplicacoes-descricao{
+    max-width:800px;
+    margin:0 auto 50px;
+    color:#555;
+    line-height:32px;
+    font-size:18px;
+}
+
+.grid-aplicacoes{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.app-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.app-card:hover{
+    transform:translateY(-8px);
+}
+
+.icone{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.app-card h3{
+    color:#007396;
+    margin-bottom:15px;
+}
+
+.app-card p{
+    color:#555;
+    line-height:28px;
+}
+
+.vantagens{
+    padding:90px 8%;
+    background:white;
+    text-align:center;
+}
+
+.vantagens h2{
+    font-size:36px;
+    color:#007396;
+    margin-bottom:50px;
+}
+
+.comparacao{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+.box{
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:left;
+}
+
+.box h3{
+    margin-bottom:25px;
+}
+
+.box ul{
+    list-style:none;
+}
+
+.box li{
+    margin-bottom:18px;
+    line-height:28px;
+}
+
+.vantagem{
+    background:#f4fff6;
+    border-left:8px solid #4CAF50;
+}
+
+.desvantagem{
+    background:#fff5f5;
+    border-left:8px solid #E53935;
+}
+
+.curiosidades{
+    padding:90px 8%;
+    background:#eef6fa;
+    text-align:center;
+}
+
+.curiosidades h2{
+    font-size:36px;
+    color:#007396;
+    margin-bottom:45px;
+}
+
+.curiosidade-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.curiosidade{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.curiosidade h3{
+    margin-bottom:18px;
+    color:#007396;
+}
+
+.curiosidade p{
+    color:#555;
+    line-height:28px;
+}
